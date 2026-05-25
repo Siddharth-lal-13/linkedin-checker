@@ -1,0 +1,15 @@
+# requirements.txt — LinkedIn Profile Checker
+# ============================================
+
+# Core HTTP client — async, HTTP/2 support
+httpx[http2]>=0.27.0
+
+# FastAPI + server (only needed for api.py, not the CLI)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Pydantic (FastAPI dependency, pinned for v2 compat)
+pydantic>=2.7.0
+
+# File upload support (FastAPI CSV upload endpoint)
+python-multipart>=0.0.9
